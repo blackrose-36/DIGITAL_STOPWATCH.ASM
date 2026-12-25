@@ -41,13 +41,4 @@ The program switches to video mode `13h`, then loops continuously. It reads the 
 - Resolution is one second, and a partial second is lost on pause and resume.
 - Text appears grey in our EMU8086 test run, despite the color values in the code.
 
-## Team
 
-| Member | Contribution |
-|--------|--------------|
-| Zoha Tariq | User interface and display |
-| Huma Zafar | Timing logic |
-| M Wajeh Ul Hassan | Keyboard control and program flow |
-| Eman Nazeer | Time display and number conversion |
-
-**Instructor:** Sir Hasnain Khan
