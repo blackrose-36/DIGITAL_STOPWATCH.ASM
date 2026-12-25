@@ -5,9 +5,9 @@ A keyboard-controlled digital stopwatch written in 8086 Assembly Language for EM
 ## Features
 
 - Displays elapsed time as `HH:MM:SS`
-- Pause, resume, reset and stop from the keyboard
-- Accepts both uppercase and lowercase keys
-- Shows the current status on screen
+- Pause, resume, reset and stop from the keyboard.
+- Accepts both uppercase and lowercase keys.
+- Shows the current status on screen.
 
 ## Controls
 
